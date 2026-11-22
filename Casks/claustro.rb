@@ -1,15 +1,15 @@
 require_relative "../lib/private_github_release_download_strategy"
 
 cask "claustro" do
-  version "0.19.1"
+  version "0.20.0"
   arch arm: "arm64", intel: "amd64"
   on_arm do
-    sha256 "0384af785927c72e7bdbdbe082b1234a19df13bc568a50dd91aa79c7d0561d10"
+    sha256 "2d0c32549a9a4683da219349961e9453586ccc72f85b7cb5a2fa35df76151dd8"
   end
   on_intel do
-    sha256 "f22d9afeb41fb16a06d030261d6f3f72caa4b57905c3f5a20d1227213fe54e51"
+    sha256 "3840b60e544c15160ff9f169b6301aaa6f259c9da6daa657222aed7d5f6203a8"
   end
-  url "https://github.com/uniforgeai/claustro/releases/download/v0.19.1/claustro_#{version}_darwin_#{arch}.zip",
+  url "https://github.com/uniforgeai/claustro/releases/download/v0.20.0/claustro_#{version}_darwin_#{arch}.zip",
       using: GitHubPrivateRepositoryReleaseDownloadStrategy
   name "Claustro"
   desc "Disposable Docker sandboxes with T3 and direct ACP"
